@@ -1,0 +1,11 @@
+streamlit
+chromadb
+langchain
+langchain-core
+langchain-groq
+langchain-community
+pypdf
+python-docx
+sentence-transformers
+rank-bm25
+python-dotenv
